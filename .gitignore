@@ -2,6 +2,20 @@
 ref/
 __pycache__/
 .DS_Store
+node_modules/
+.wrangler/
+.dev.vars
+.dev.vars.*
 .env
+.env.*
+!.env.sample
 config.json
 json/
+
+# Local credentials, logs and database exports
+*.env
+*.pem
+*.key
+*.log
+*.sqlite*
+*.db
